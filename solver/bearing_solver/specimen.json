@@ -1,0 +1,78 @@
+{
+  "version": "public-geometry-1",
+  "bearing": {
+    "bore_mm": 133.0,
+    "od_mm": 202.0,
+    "pitch_mm": 168.0,
+    "ball_mm": 22.2,
+    "balls": 20,
+    "angle_deg": 28.0,
+    "ring_material": "M50 NiL",
+    "ball_material": "AISI M50",
+    "cage_material": "AISI 4340 镀银",
+    "inner_ring": "双半内圈",
+    "guide": "内圈双侧引导"
+  },
+  "geometry": {
+    "reference_c": 20.0,
+    "fi": 0.52,
+    "fo": 0.52,
+    "inner_shoulder_fraction": 0.75,
+    "outer_shoulder_fraction": 0.25,
+    "width_ball_ratio": 1.35,
+    "guide_diametral_clearance_mm": 0.7,
+    "pocket_diametral_clearance_mm": 0.7,
+    "cage_wall_radial_mm": 2.5,
+    "shaft_diametral_fit_mm": 0.089
+  },
+  "comparison": {
+    "bore_alternative_mm": 133.35,
+    "wall_alternative_mm": 5.0,
+    "fit_low_mm": 0.076,
+    "fit_high_mm": 0.102,
+    "capture_alternative": 0.85
+  },
+  "support": {
+    "shaft_id_mm": null,
+    "shaft_E_GPa": null,
+    "shaft_nu": null,
+    "ring_E_GPa": null,
+    "ring_nu": null,
+    "housing_bore_mm": null,
+    "housing_od_mm": null,
+    "housing_E_GPa": null,
+    "housing_nu": null
+  },
+  "oil": {
+    "name": "Forster 试验多元醇酯油",
+    "rho_intercept": 1009.0,
+    "rho_slope": -0.7296,
+    "cp_intercept": 1763.2,
+    "cp_slope": 2.4171,
+    "walther_A": 9.102,
+    "walther_m": 3.586,
+    "walther_offset": 0.7
+  },
+  "supply": {
+    "race_slot_width_mm": 3.81,
+    "race_slot_height_mm": 1.27,
+    "land_hole_mm": 1.59,
+    "passages_reported": 16,
+    "capture": 1.0,
+    "bypass_of_captured": 0.0,
+    "race": 0.6,
+    "land_1": 0.2,
+    "land_2": 0.2
+  },
+  "grid": {
+    "dn_mm_rpm": [
+      1680000
+    ],
+    "inlet_c": [
+      100
+    ],
+    "axial_N": 24000,
+    "radial_N": 0.0,
+    "per_bearing_L_min": 9.3
+  }
+}

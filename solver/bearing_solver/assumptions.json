@@ -1,0 +1,13 @@
+{
+  "shaft_id_fraction": 0.5, "housing_od_mm": 250, "housing_diametral_fit_um": 0,
+  "E_GPa": 211, "nu": 0.30, "steel_density": 7800,
+  "cage_E_GPa": 205, "cage_nu": 0.29, "cage_density": 7850,
+  "alpha_per_K": 0.0000115, "normal_damping_factor": 0.08,
+  "traction_limit": 0.04, "traction_scale_m_s": 0.5,
+  "hysteresis": 0.000575, "swirl_of_cage": 0.5,
+  "pocket_friction": 0.05, "pocket_damping_Ns_m": 30,
+  "pocket_film_fraction": 0.5, "pressure_viscosity_Pa_inv": 1.85e-8,
+  "sigma_um": 0.3, "guide_friction": 0.05, "band_fraction": 0.75,
+  "initial_offset_um": 10, "initial_tilt_urad": 10, "initial_phase_fraction": 0.03,
+  "sectors": 128, "quad_r": 4, "quad_theta": 16
+}

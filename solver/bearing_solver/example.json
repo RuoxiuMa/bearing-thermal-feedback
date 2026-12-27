@@ -1,0 +1,7 @@
+{
+  "id": "synthetic",
+  "dn_mm_rpm": 1680000,
+  "mass_kg_s": 0.141,
+  "axial_N": 24000,
+  "inlet_C": 100
+}
