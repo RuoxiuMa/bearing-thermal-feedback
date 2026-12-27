@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bearing-thermal-solver"
+version = "0.1.0"
+description = "Angular contact bearing dynamics, layered TEHL and a coupled thermal network"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "scipy>=1.14"]
+
+[project.scripts]
+bearing-solver = "bearing_solver.__main__:main"
+
+[tool.setuptools]
+packages = ["bearing_solver"]
+
+[tool.setuptools.package-data]
+bearing_solver = ["*.json", "Dynamics.cs", "run.ps1"]
+
+[tool.ruff]
+line-length = 105
+target-version = "py311"
