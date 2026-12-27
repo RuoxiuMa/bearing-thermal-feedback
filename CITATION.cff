@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it in your research."
+type: software
+title: "Bearing thermal feedback"
+authors:
+  - family-names: "麻"
+    given-names: "若琇"
+version: "0.1.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/imtiyazburri-hash/bearing-thermal-feedback"
+url: "https://github.com/imtiyazburri-hash/bearing-thermal-feedback"

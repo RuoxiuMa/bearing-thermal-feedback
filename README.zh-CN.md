@@ -1,5 +1,7 @@
 # 环下润滑角接触球轴承热反馈
 
+**作者**　麻若琇 · [软件引用信息](CITATION.cff)
+
 [English](README.md) · [求解器说明](solver/README.zh-CN.md) · [结果字段](solver/OUTPUT.md) · [后处理与绘图](analysis/README.md)
 
 程序用于比较不同供油质量流量和轴向载荷下的外圈温升。Python 求解分层热弹流润滑与热网络，C# 积分钢球和保持架运动。公开包只附合成工况和合成演示数据，不含论文原始测量值、历史热初值或计算结果。

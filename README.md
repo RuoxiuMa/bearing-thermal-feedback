@@ -1,5 +1,7 @@
 # Bearing thermal feedback
 
+**Author**  麻若琇 · [Cite this software](CITATION.cff)
+
 [中文说明](README.zh-CN.md) · [Solver and operating conditions](solver/README.md) · [Model outputs](solver/OUTPUT.md) · [Analysis and plots](analysis/README.md)
 
 Study how oil supply and axial load affect the outer-ring temperature of an under-race lubricated angular contact ball bearing. This repository includes a Python and C# solver, paired comparisons and figure generation. It uses synthetic examples only. No measured temperatures, research results or historical warm starts are distributed.
