@@ -5,6 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "bearing-thermal-solver"
 version = "0.1.0"
+authors = [{ name = "麻若琇" }]
 description = "Angular contact bearing dynamics, layered TEHL and a coupled thermal network"
 readme = "README.md"
 requires-python = ">=3.11"

@@ -1,5 +1,7 @@
 # Bearing thermal solver
 
+**Author**  麻若琇
+
 [中文使用指南](README.zh-CN.md)
 
 This directory contains the numerical solver for an axially loaded angular contact bearing with under-race lubrication. It connects a C# time integrator for the balls and cage to a layered thermal elastohydrodynamic lubrication (TEHL) solver and two coupled 17-node thermal networks. The supplied operating point is synthetic. All examples run without experimental tables, archives or network access after dependency installation.
